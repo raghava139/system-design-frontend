@@ -1,0 +1,23 @@
+{
+  "name": "routing-setup",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "npx parcel index.html",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.8"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  }
+}
