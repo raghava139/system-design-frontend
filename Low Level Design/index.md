@@ -6,3 +6,4 @@ LOW LEVEL DESIGN(LLD):
 5. State Management + Libraries
 6. Multi Language Support
 7. Infinite Scroll
+8. Accordion

@@ -1,0 +1,19 @@
+.accordion-container{
+    background-color: lightgray;
+    width: 600;
+    border:1px solid black
+}
+
+.title{
+    padding-bottom:2px;
+    border:2px solid gray;
+    background-color: gray;
+    color:white;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.desc{
+    padding:10px 6px;
+    border:1px solid gray
+}
