@@ -3,3 +3,6 @@ LOW LEVEL DESIGN(LLD):
 2. Config Driven UI
 3. Shimmer UI
 4. Routing & Protected Routes
+5. State Management + Libraries
+6. Multi Language Support
+7. Infinite Scroll
