@@ -7,3 +7,5 @@ LOW LEVEL DESIGN(LLD):
 6. Multi Language Support
 7. Infinite Scroll
 8. Accordion
+9. Reddit Nested Comments
+10. Image Slider.
