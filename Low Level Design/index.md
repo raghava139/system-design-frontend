@@ -9,3 +9,6 @@ LOW LEVEL DESIGN(LLD):
 8. Accordion
 9. Reddit Nested Comments
 10. Image Slider.
+11. Pagination-1
+12. Pagination-2
+13. Real Time Updates
