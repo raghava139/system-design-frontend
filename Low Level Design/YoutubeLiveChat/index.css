@@ -1,0 +1,25 @@
+.main{
+    display: flex;
+    flex-wrap: wrap;
+}
+.youtube-chat {
+    display: flex;
+  border: 1px solid black;
+  height:  700px;
+  width: 450px;
+  overflow-y: scroll;
+   flex-direction: column-reverse;
+
+}
+
+.youtube-chat_heading{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    margin: 0;
+
+}
+.message{
+    display: flex;
+    padding-left:22px
+}
